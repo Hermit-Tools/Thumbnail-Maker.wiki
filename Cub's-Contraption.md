@@ -1,6 +1,6 @@
 v0 to v1.0 is directed towards making cubfan135's thumbnail-maker. Cub is the veteran of veterans. His thumbnails are so simple yet so outstanding.
 #### Analysis
-We have analysed his thumbnails from his first HC season to the current season. Following is a typical thumbnail.
+We have analysed his thumbnails from his first HC season to the current season. Following is a typical thumbnail.<br>
 ![cubfan135 Episode 31 HermitCraft S7 Thumbnail](https://i.ytimg.com/vi/XXXHlyQFOQg/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLA8oD_z3GcsEKuelxG0TnJzb1p29Q)  
 His thumbnail consists of a background image(namely a screenshot), the season logo and the episode number.
 #### How we did it?
