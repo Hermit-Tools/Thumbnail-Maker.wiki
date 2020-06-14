@@ -3,3 +3,6 @@ Welcome to the Thumbnail-Maker wiki! This wiki is for helping anyone wishing to 
 Our goal is to make a Thumbnail-Maker for each hermit. We have divided this big quest into many parts. One for every hermit. One part also represents one major version. For example, v1.1 to v2.0 is targeted towards making a thumbnail-maker for TFC.  
 Before starting a new version, we first analyze how the hermit makes his/her thumbnail. Later we discuss what is the best way to implement those features on the webpage. Next step is to make the tool. Then we bug-proof the code and finally stylise the page.  
 Now that you know the recipe, see it in action in one of the thumbnail-maker page.
+## File Structure
+We use a very simple file structure. For every new thumbnail-maker started, we make a new folder named as the corresponding hermit. Within that folder, for the most part, only three files exist. Namely `index.html` which contains the HTML code, `script.js` containing Javascript and `style.css` residing all the CSS in it.
+We try to avoid using any external library. But we can use a library if it is very much important.
