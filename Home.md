@@ -4,5 +4,5 @@ Our goal is to make a Thumbnail-Maker for each hermit. We have divided this big 
 Before starting a new version, we first analyze how the hermit makes his/her thumbnail. Later we discuss what is the best way to implement those features on the webpage. Next step is to make the tool. Then we bug-proof the code and finally stylise the page.  
 Now that you know the recipe, see it in action in one of the thumbnail-maker page.
 ## File Structure
-We use a very simple file structure. For every new thumbnail-maker started, we make a new folder named as the corresponding hermit. Within that folder, for the most part, only three files exist. Namely `index.html` which contains the HTML code, `script.js` containing Javascript and `style.css` residing all the CSS in it.
+We use a very simple file structure. For every new thumbnail-maker started, we make a new folder named as the corresponding hermit. Within that folder, in addition to resources like icons, only four files exist. Namely `index.html` which contains the HTML code, `script.js` containing Javascript, `style.css` residing all the CSS in it and `manifest.webmanifest`. After completion of a thumbnail-maker, we minify those files and save them with a `.min` before the file extensions.  
 We try to avoid using any external library. But we can use a library if it is very much important.
