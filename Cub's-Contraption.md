@@ -2,9 +2,9 @@ v0 to v1.0 is directed towards making cubfan135's thumbnail-maker. Cub is the ve
 #### Analysis
 We have analysed his thumbnails from his first HC season to the current season. Following is a typical thumbnail.<br>
 ![cubfan135 Episode 31 HermitCraft S7 Thumbnail](https://i.ytimg.com/vi/XXXHlyQFOQg/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLA8oD_z3GcsEKuelxG0TnJzb1p29Q)  
-His thumbnail consists of a background image(namely a screenshot), the season logo and the episode number.
+His thumbnail consists of a background image(namely a screenshot), the season logo, and the episode number.
 #### How we did it?
-Cubfan's thumbnail-maker is up and running [here](https://hermit-tools.github.io/Thumbnail-Maker/cubfan135). It is still to be stylised but it is fully functional.  
+Cubfan's thumbnail-maker is up and running [here](https://hermit-tools.github.io/Thumbnail-Maker/cubfan135). It is fully functional.  
 
 We are using the HTML `canvas` element for previewing the result. Ultimately the same preview gets converted into a PNG image as the final result. Hence it is a What You See Is What You Get editor. The canvas is sized to `1920x1080`. It is scaled down to 360p by CSS. Thus the preview is in 360p but the result is in 1080p.  
 
