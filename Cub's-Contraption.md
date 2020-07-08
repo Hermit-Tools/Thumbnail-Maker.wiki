@@ -45,7 +45,7 @@ function episodeNum() {
 First of all this function gets the episode number from `input type="text"` named `epNumSelector`. The next blocks of code style text to match Cub's style. The next block places the text at the correct position and fills & strokes the text.
 
 ##### Step 3
-This final steps added the HermitCraft logo Cub uses. This is the code.
+This final steps added the Hermitcraft logo Cub uses. This is the code.
 ```javascript
 function hcLogo() {
     if (hcLogoToggler.checked) {
