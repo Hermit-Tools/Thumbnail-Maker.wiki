@@ -1,4 +1,4 @@
-Joey is the name for *v2.1-3.0* of Thumbnail-Maker. Joey is the Thumbnail-Maker for Joe Hills. Joe Hills likes to do everything the **Joe Hills Way**. One can clearly spot the **Joe Hills** difference in his works.
+Joey is the name for *v2.1-3.0* of Thumbnail-Maker. Joey is the Thumbnail-Maker for Joe Hills. Joe Hills likes to do everything the **Joe Hills Way**. One can clearly spot the **Joe Hills difference** in his works.
 # Analysis
 We analyzed his thumbnails from the start of season 7. We could not find one thumbnail to represent a typical thumbnail. This is what we analyzed.
 
